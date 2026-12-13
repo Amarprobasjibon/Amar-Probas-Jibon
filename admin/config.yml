@@ -1,0 +1,46 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "uploads"
+public_folder: "/uploads"
+locale: "bn"
+
+site_url: "https://amar-probas-jiboner-golpo.netlify.app"
+display_url: "https://amar-probas-jiboner-golpo.netlify.app"
+
+collections:
+  - name: "stories"
+    label: "প্রবাস জীবনের গল্প"
+    label_singular: "গল্প"
+    folder: "stories"
+    create: true
+    delete: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    extension: "md"
+    format: "frontmatter"
+    summary: "{{title}} — {{date}}"
+    sortable_fields: ["date", "title"]
+    fields:
+      - name: "title"
+        label: "গল্পের শিরোনাম"
+        widget: "string"
+        required: true
+      - name: "date"
+        label: "প্রকাশের তারিখ"
+        widget: "datetime"
+        required: true
+        format: "YYYY-MM-DDTHH:mm:ssZ"
+      - name: "category"
+        label: "গল্পের বিভাগ"
+        widget: "string"
+        required: true
+        default: "প্রবাস জীবনের গল্প"
+      - name: "image"
+        label: "গল্পের ছবি"
+        widget: "image"
+        required: false
+      - name: "body"
+        label: "সম্পূর্ণ গল্প"
+        widget: "markdown"
+        required: true
