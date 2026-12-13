@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>গল্প প্রকাশ — Admin | আমার প্রবাস জীবনের গল্প</title>
+    <style>
+      :root { color-scheme: light; font-family: system-ui, -apple-system, "Noto Sans Bengali", Arial, sans-serif; color: #16343b; background: #f6f7f5; }
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      header { padding: 18px 24px; background: #fff; border-bottom: 1px solid #e3e9e5; }
+      header strong { display: block; font-size: 1.1rem; }
+      header span { color: #60747a; font-size: .9rem; }
+      main { width: min(980px, calc(100% - 32px)); margin: 32px auto; }
+      .intro { padding: 22px; margin-bottom: 20px; border: 1px solid #e1e8e3; border-radius: 14px; background: #fff; }
+      h1 { margin: 0 0 8px; font-size: 1.5rem; }
+      p { margin: 6px 0; line-height: 1.7; }
+      .hint { color: #60747a; font-size: .92rem; }
+      #nc-root { min-height: 360px; }
+    </style>
+    <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+    <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+  </head>
+  <body>
+    <header>
+      <strong>আমার প্রবাস জীবনের গল্প</strong>
+      <span>Admin Panel · গল্প তৈরি, সম্পাদনা ও প্রকাশ</span>
+    </header>
+    <main>
+      <section class="intro">
+        <h1>গল্প ব্যবস্থাপনা</h1>
+        <p>এখান থেকে নতুন গল্প লিখুন, ছবি যোগ করুন, পুরোনো গল্প সম্পাদনা করুন এবং প্রকাশ করুন।</p>
+        <p class="hint">প্রকাশিত গল্প মূল ওয়েবসাইটের গল্পের তালিকায় দেখাবে। লগইন করতে আপনার অনুমোদিত Netlify Identity অ্যাকাউন্ট ব্যবহার করুন।</p>
+      </section>
+      <div id="nc-root"></div>
+    </main>
+  </body>
+</html>
