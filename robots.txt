@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://amar-probas-jiboner-golpo.netlify.app/sitemap.xml
